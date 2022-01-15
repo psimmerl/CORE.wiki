@@ -10,6 +10,10 @@
 ![Je_pteta1D](https://user-images.githubusercontent.com/1372664/149639911-065d5300-1a1f-49f5-ab4e-2d66b9d59de4.png)
 ![Je_pteta2D](https://user-images.githubusercontent.com/1372664/149639910-f25591e4-54d7-4716-b558-24dd5f34d469.png)
 
+
+***
+
+# old - not split on e'
 ## All electrons/positrons, no cuts 
 ![Je_multiplicity](https://user-images.githubusercontent.com/1372664/149611163-bb35b6aa-c3ea-4a04-978b-4d2696014b44.png)
 ![Je_p_theta](https://user-images.githubusercontent.com/1372664/149612339-eb4b7538-deca-4485-945a-299f8db90ad0.png)
