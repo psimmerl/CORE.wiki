@@ -1,6 +1,7 @@
 # J/Psi -> e+ + e-
 ## All electrons/positrons, no cuts 
 ![Je_multiplicity](https://user-images.githubusercontent.com/1372664/149611163-bb35b6aa-c3ea-4a04-978b-4d2696014b44.png)
+![Je_p_theta](https://user-images.githubusercontent.com/1372664/149612339-eb4b7538-deca-4485-945a-299f8db90ad0.png)
 ![Je_phase1D](https://user-images.githubusercontent.com/1372664/149611164-a528921e-4946-494e-899a-97e959dcee4f.png)
 ![Je_em_phase2D](https://user-images.githubusercontent.com/1372664/149611161-d3d2a90f-2924-4e79-a4a1-e939bdd61330.png)
 ![Je_ep_phase2D](https://user-images.githubusercontent.com/1372664/149611162-a3e51809-84ce-4dae-ace0-2dd621975126.png)
