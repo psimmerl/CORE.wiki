@@ -1,4 +1,15 @@
 # J/Psi -> e+ + e-
+## All electrons/positrons, no cuts, split on e' - 01/15/2021
+![Je_multiplicity](https://user-images.githubusercontent.com/1372664/149639918-e46de7d1-8927-4138-aaab-ffd77974dcef.png)
+![Je_q2](https://user-images.githubusercontent.com/1372664/149639915-79e0c337-3675-4661-909b-18dbd07b61b2.png)
+![Je_p_theta](https://user-images.githubusercontent.com/1372664/149639916-b952236c-7123-47f1-ab5a-9f9e93975800.png)
+![Je_phase1D](https://user-images.githubusercontent.com/1372664/149639917-a3d1b02a-20e3-40f7-a2f5-aabea9c0fd7f.png)
+![Je_escat_phase2D](https://user-images.githubusercontent.com/1372664/149639914-7114f5bf-adfa-4d3c-b8b5-5cb017dbe88b.png)
+![Je_em_phase2D](https://user-images.githubusercontent.com/1372664/149639913-86d46c84-172d-4cf4-8afd-9a2cabbad405.png)
+![Je_ep_phase2D](https://user-images.githubusercontent.com/1372664/149639912-dbc1f4a9-c7ca-47e7-81c4-3d4df2565594.png)
+![Je_pteta1D](https://user-images.githubusercontent.com/1372664/149639911-065d5300-1a1f-49f5-ab4e-2d66b9d59de4.png)
+![Je_pteta2D](https://user-images.githubusercontent.com/1372664/149639910-f25591e4-54d7-4716-b558-24dd5f34d469.png)
+
 ## All electrons/positrons, no cuts 
 ![Je_multiplicity](https://user-images.githubusercontent.com/1372664/149611163-bb35b6aa-c3ea-4a04-978b-4d2696014b44.png)
 ![Je_p_theta](https://user-images.githubusercontent.com/1372664/149612339-eb4b7538-deca-4485-945a-299f8db90ad0.png)
