@@ -1,3 +1,21 @@
+### Info:
+* /work/eic/users/psimmerl/TOPEG/topeg_large_kins/
+* _GeV_ for electron beam energy and nuclear beam energy
+* _GeV^2_ for Q2 min, Q2 max, t min, t range
+* W2 min = 16 _GeV^2_
+* Electron theta max = 1.5708 _radians_
+* Model 2, Coherent He-4 DVCS - _S. Fucini, S. Scopetta and M. Viviani Phys.Rev.C 98 (2018) 1, 015203_
+
+---
+
+### Initially started with:
+* Nb of TFoam cells: 25,000
+* Nb of samples per cell: 1,000
+
+I ran each configuration on the batch farm for the maximum allowed time (4 days). I then lowered the Nb of samples per cell based on the number of calls TOPEG made. If the nb of samples/cell was less than 100, I instead set it to 100 and decreased the nb of TFoam cells.
+
+---
+
 | Output Name | Electron E | Nuclear P | TFoam Cells | Samples / Cell | y Min | y Max | Q2 min | Q2 Max | t min | t Range |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | CORE_10x164-M2-Nh_4-100Q2_5-90y_1-1200t | 10.0 | 164.0 | 630 | 100 | 0.05 | 0.9 | 4.0 | 100.0 | 0.001 | 1.2 |
@@ -34,19 +52,3 @@
 | CORE_5x550-M2-Ph_4-100Q2_5-90y_1-1200t | 5.0 | 550.0 | 340 | 100 | 0.05 | 0.9 | 4.0 | 100.0 | 0.001 | 1.2 |
 | CORE_5x550-M2-Ph_4-100Q2_5-90y_200-1200t | 5.0 | 550.0 | 340 | 100 | 0.05 | 0.9 | 4.0 | 100.0 | 0.2 | 1.2 |
 | CORE_5x550-M2-Ph_4-100Q2_5-90y_200-800t | 5.0 | 550.0 | 425 | 100 | 0.05 | 0.9 | 4.0 | 100.0 | 0.2 | 0.8 |
-
-
-Additional Info:
-* /work/eic/users/psimmerl/TOPEG/topeg_large_kins/
-* _GeV_ for electron beam energy and nuclear beam energy
-* _GeV^2_ for Q2 min, Q2 max, t min, t range
-* W2 min = 16 _GeV^2_
-* Electron theta max = 1.5708 _radians_
-
---
-
-Initially started with:
-* Nb of TFoam cells: 25,000
-* Nb of samples per cell: 1,000
-
-I ran each configuration on the batch farm for the maximum allowed time (4 days). I then lowered the Nb of samples per cell based on the number of calls TOPEG made. If the nb of samples/cell was less than 100, I instead set it to 100 and decreased the nb of TFoam cells.
