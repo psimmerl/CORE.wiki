@@ -1,4 +1,4 @@
-| Output Name | Electron E | Nuclear P | TFoam Cells | Samples/Cell | y Min | y Max | Q2 min | Q2 Max | t min | t Range |
+| Output Name | Electron E | Nuclear P | TFoam Cells | Samples / Cell | y Min | y Max | Q2 min | Q2 Max | t min | t Range |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | CORE_10x164-M2-Nh_4-100Q2_5-90y_1-1200t | 10.0 | 164.0 | 630 | 100 | 0.05 | 0.9 | 4.0 | 100.0 | 0.001 | 1.2 |
 | CORE_10x164-M2-Nh_4-100Q2_5-90y_200-1200t | 10.0 | 164.0 | 630 | 100 | 0.05 | 0.9 | 4.0 | 100.0 | 0.2 | 1.2 |
