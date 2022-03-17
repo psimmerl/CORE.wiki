@@ -37,6 +37,7 @@
 
 
 Additional Info:
+* /work/eic/users/psimmerl/TOPEG/topeg_large_kins/
 * _GeV_ for electron beam energy and nuclear beam energy
 * _GeV^2_ for Q2 min, Q2 max, t min, t range
 * W2 min = 16 _GeV^2_
