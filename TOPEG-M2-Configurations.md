@@ -55,7 +55,7 @@ I ran each configuration on the batch farm for the maximum allowed time (4 days)
 
 ---
 
-| File | Events |
+| File | Events (03/17/21, 12:48)|
 | -- | -- |
 | CORE_10x164-M2-Nh_4-100Q2_5-90y_200-1200t | 489000 |
 | CORE_10x164-M2-Nh_4-100Q2_5-90y_200-800t | 479000 |
