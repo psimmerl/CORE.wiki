@@ -55,6 +55,9 @@ I ran each configuration on the batch farm for the maximum allowed time (4 days)
 
 ---
 
+### Number of events currently generated in each configuration
+* Goal of 10M/config
+
 | File | Events (03/22/21, 12:45)|
 | -- | -- |
 | CORE_10x164-M2-Nh_4-100Q2_5-90y_1-1200t | 2,746,000 |
